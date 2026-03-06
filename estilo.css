@@ -1,0 +1,84 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Cinza muito claro para não cansar a vista */
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+#tudo {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sombra suave para dar profundidade */
+    border-radius: 8px;
+}
+
+/* Tipografia */
+h1 {
+    color: #2c3e50;
+    border-bottom: 3px solid #1abc9c; /* Detalhe em turquesa escuro */
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+h3 {
+    color: #16a085;
+    margin-top: 30px;
+}
+
+p {
+    color: #444;
+    padding: 10px 0;
+    text-align: justify;
+}
+
+/* Imagens */
+img {
+    width: 100%; /* Imagem ocupa a largura do container */
+    max-width: 500px; /* Mas não passa de 500px */
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Menu de Navegação */
+#menu {
+    background-color: #2c3e50;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap; /* Ajusta em telas menores */
+}
+
+#menu a {
+    text-decoration: none;
+    background-color: transparent;
+    color: #ecf0f1;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s; /* Efeito suave ao passar o mouse */
+    font-weight: bold;
+    border: 1px solid transparent;
+}
+
+#menu a:hover {
+    background-color: #1abc9c;
+    color: white;
+    border: 1px solid #16a085;
+}
+
+/* Ajuste específico para a imagem do gatinho ou ícones pequenos */
+img[src*="gatinho"] {
+    width: 150px;
+    border-radius: 50%; /* Torna o gatinho circular */
+    margin: 20px auto;
+}
